@@ -285,3 +285,31 @@ dotnet publish -nologo --configuration Release --runtime linux-x64 --no-self-con
 ## Push docker image to docker hub
 
 https://docs.docker.com/build/ci/github-actions/
+
+
+## Automapper is not mapping values of nested object (null) 
+
+This challenge did not have anything to do with nested objects. My Data Transfer Object (DTO) did not have a setter. 
+
+This will NOT WORK with auto mapper: 
+```c#
+public class DeploymentInstanceDto
+{
+    public string? HostName { get; }
+    public string? IpAddress { get; }
+}
+```
+
+
+Do not forget about setters: 
+
+```c#
+public class DeploymentInstanceDto
+{
+    public string? HostName { get; set; }
+    public string? IpAddress { get; set; }
+}
+```
+
+
+
