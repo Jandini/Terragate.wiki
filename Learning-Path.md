@@ -142,6 +142,19 @@ The copy will find all the files (recursively) from root of your repository and 
 
 
 
+## Running terraform inside container: no such host
+
+Running terraform inside container throws: 
+```
+Error: Error: Unable to get auth token: Post "https://***/identity/api/tokens": dial tcp: lookup *** on 8.8.8.8:53: no such host
+  with provider["registry.terraform.io/vmware/vra7"],
+  on vra7_provider_3.0.2.tf line 15, in provider "vra7":
+  15: provider "vra7" {
+```
+
+
+
+
 ## Reduce docker image size  
 
 Removing files `rm terraform_1.3.7_linux_amd64.zip` reduces image size. Each RUN creates a docker image layer. The break line character `&& \` allows to execute multiple commands and create one docker image layer.  This is example of terraform running in alpine Linux. 
