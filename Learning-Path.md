@@ -152,6 +152,13 @@ Error: Error: Unable to get auth token: Post "https://***/identity/api/tokens": 
   15: provider "vra7" {
 ```
 
+Workaround: 
+
+Add host name to hosts `***` is full host and domain name.
+```dockerfile
+# workaround 
+RUN echo '10.12.120.50 ***' >> /etc/hosts
+```
 
 
 
