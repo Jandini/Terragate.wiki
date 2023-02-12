@@ -154,10 +154,10 @@ Error: Error: Unable to get auth token: Post "https://***/identity/api/tokens": 
 
 Workaround: 
 
-Add host name to hosts `***` is full host and domain name.
+Add host name to hosts `***` is full host and domain name and `x.x.x.x` is your the IP address.
 ```dockerfile
 # workaround 
-RUN echo '10.12.120.50 ***' >> /etc/hosts
+RUN echo 'x.x.x.x ***' >> /etc/hosts
 ```
 
 
