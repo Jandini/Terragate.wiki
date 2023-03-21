@@ -332,4 +332,13 @@ public class DeploymentInstanceDto
 ```
 
 
+## How to limit Docker desktop resource consumption
+
+* Create `.wslconfig` in %USERPROFILE%\.wslconfig
+
+```
+[wsl2]
+memory=4GB
+processors=4
+```
 
