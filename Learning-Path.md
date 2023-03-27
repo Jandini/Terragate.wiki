@@ -346,3 +346,8 @@ processors=4
 ```
 wsl --shutdown
 ```
+
+## Develop without Docker Desktop
+
+https://medium.com/@pawelmarcinkiewicz/how-to-use-docker-on-windows-10-without-docker-desktop-548b39738268
+
